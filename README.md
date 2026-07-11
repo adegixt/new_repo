@@ -1,2 +1,2 @@
 # new_repo
-udated description
+updated description
