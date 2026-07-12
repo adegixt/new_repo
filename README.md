@@ -1,2 +1,2 @@
 # new_repo
-edited redmie
+edited redmier
